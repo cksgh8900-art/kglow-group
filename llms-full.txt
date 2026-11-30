@@ -448,8 +448,8 @@ A: 셀러가 정해요. 상품별, 상품 묶음별, 전체 상품 단위로 1~8
 
 출처: TikTok Shop Academy(US), 카테고리별 판매 수수료 (2026-10-08 업데이트) https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682&lang=en, TikTok Shop Academy(US), Referral Fee Updates 2024 (2025-05-08 업데이트) https://seller-us.tiktok.com/university/essay?knowledge_id=5982454398175018&lang=en, TikTok Shop Academy(US), Setting Up Affiliate Collaborations (2026-07-16) https://seller-us.tiktok.com/university/essay?knowledge_id=6837873164896001&lang=en, TikTok Shop Academy(US), Finance & Settlement 101 (2026-08-10) https://seller-us.tiktok.com/university/essay?knowledge_id=1167036928444174&lang=en, TikTok Shop Academy(US), Dynamic Settlement and Reserve Policy (2026-07-31) https://seller-us.tiktok.com/university/essay?knowledge_id=3995852763531009&lang=en, TikTok Shop Academy(US), Guide to Samples (2026-09-24) https://seller-us.tiktok.com/university/essay?knowledge_id=5764641632306946, TikTok Shop Academy(US), Creator Eligibility Policy (2026-09-25) https://seller-us.tiktok.com/university/essay?knowledge_id=6939143037667118, TikTok 광고 도움말, GMV Max 전환 안내 (2026년 3월 업데이트) https://ads.tiktok.com/help/article/gmv-max-migration-tiktok-shop-ads
 
-## 아마존 입점 방법 7단계 (https://www.kglowofficial.co.kr/amazon/how-to-start/)
-아마존 입점 방법을 순서대로 정리했어요. 한국 사업자가 미국 아마존 셀러로 가입할 때 준비물, 계정 생성부터 본인 확인·세금·정산 설정, 뷰티 판매 승인까지 7단계와 플랜 요금, 판매 수수료, 신규 셀러 혜택을 공식 안내 기준으로 알려드려요.
+## 아마존 입점 방법·비용 총정리 (https://www.kglowofficial.co.kr/amazon/how-to-start/)
+한국 사업자도 미국 법인·계좌 없이 미국 아마존에 입점할 수 있어요. 셀러 가입 7단계와 준비물, 플랜 요금·판매 수수료·FBA 비용을 $20 화장품 1개 예시로 계산했어요. 2026년 11월 아마존 공식 요금 기준이에요.
 
 1. 서류 준비: 여권, 해외 결제가 되는 카드, 사업자등록증, 180일 안에 발급한 주소 증빙을 준비해요. 서류의 이름과 주소는 가입 정보와 띄어쓰기까지 같아야 해요.
 2. 계정 만들기: 셀러 센트럴에서 이름, 이메일, 비밀번호로 가입하고 이메일로 받은 인증번호를 넣어요. 처음에는 프로페셔널 플랜으로 시작해요.
@@ -476,6 +476,8 @@ Q: 신규 셀러 혜택이 있나요?
 A: 있어요. 브랜드 레지스트리에 등록한 브랜드는 첫 $5만 매출의 10%, 이후 $95만의 5%를 크레딧으로 받을 수 있어요(최대 $52,500). Vine, FBA 입고, 광고·쿠폰 크레딧도 있어요. 조건과 기한은 셀러 센트럴 신규 셀러 혜택 화면에서 확인하세요.
 
 출처: 아마존 글로벌셀링 코리아, 셀러 가입 안내 (가이드 2026-10-29 업데이트) https://sell.amazon.co.kr/start/registration, Amazon, Seller registration guide (2026-11 확인) https://sell.amazon.com/sell/registration-guide, 아마존 글로벌셀링 코리아, 요금 안내 (2026-11 확인) https://sell.amazon.co.kr/start/pricing, Amazon, Selling on Amazon fees (2026-11 확인) https://sell.amazon.com/pricing, Amazon, Currency Converter for Sellers (2026-11 확인) https://sell.amazon.com/programs/amazon-currency-converter, Amazon, How to sell beauty products (2026-02-17) https://sell.amazon.com/blog/how-to-sell-beauty-products, 아마존 글로벌셀링 코리아, 신규 셀러 혜택 (2026-11 확인) https://sell.amazon.co.kr/start/new-seller-incentives
+
+- 비용 예시(2026-11 아마존 공식 요금 기준): $20 화장품 1개를 FBA로 팔면 판매 수수료 15% $3.00, FBA 물류 수수료(소형 표준 8oz 이하) $3.54, 연료·물류 할증 3.5% $0.12를 빼고 $13.34가 남아요. 상품 원가, 미국 배송비, 광고비, 월 $39.99 플랜 요금은 별도예요.
 
 ## 미국 인플루언서 시딩·해외 체험단 대행 (https://www.kglowofficial.co.kr/us/influencer-seeding/)
 K-GLOW는 한국 브랜드를 위해 미국 인플루언서 시딩과 대규모 체험단을 대신 운영해요. 고객층이 맞는 틱톡 크리에이터를 찾고, 미국 안에서 샘플을 보내고, 협찬 표시(FTC)와 게시·판매 기록까지 한곳에서 관리해요.
