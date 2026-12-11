@@ -57,6 +57,9 @@
 - [인도 화장품 시장](https://www.kglowofficial.co.kr/india/market/): 인도 뷰티 시장 규모와 2030년 전망, 온라인·퀵커머스 비중, 한국 화장품 대인도 수출 실적, 유망 품목을 출처와 함께 정리했어요. 2026년 10월 기준.
 - [인도 화장품 유통 채널 가이드](https://www.kglowofficial.co.kr/india/distribution/): 인도 화장품 유통 채널 가이드예요. 뷰티몰(Nykaa), 종합 이커머스(Amazon India), 퀵커머스, 오프라인의 차이와 채널 고르는 법, 유통 파트너 고르는 법을 정리했어요.
 
+## 무료 자료
+- [크리스마스 AI 영상 프롬프트 4종](https://www.kglowofficial.co.kr/guides/christmas-ai-video-prompts/): 제품 사진 한 장으로 크리스마스 광고 영상을 만드는 ChatGPT·Gemini 프롬프트 4종(한국어·영어). 댓글·DM 없이 그대로 복사해 쓸 수 있어요.
+
 ## 용어
 - MoCRA: 미국 화장품 규제 현대화법. 화장품 제조시설 등록(2년마다 갱신)과 제품 리스팅(매년 갱신) 의무를 정함
 - 아마존 브랜드 레지스트리(Brand Registry): 상표(출원 중 포함)를 가진 브랜드가 아마존에서 브랜드를 보호하고 A+ 콘텐츠·브랜드 광고를 쓰게 하는 프로그램
