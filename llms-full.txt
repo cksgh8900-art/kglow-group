@@ -59,6 +59,7 @@
 
 ## 무료 자료
 - [크리스마스 AI 영상 프롬프트 4종](https://www.kglowofficial.co.kr/guides/christmas-ai-video-prompts/): 제품 사진 한 장으로 크리스마스 광고 영상을 만드는 ChatGPT·Gemini 프롬프트 4종(한국어·영어). 댓글·DM 없이 그대로 복사해 쓸 수 있어요.
+- [크리스마스 AI 영상 프롬프트 2탄](https://www.kglowofficial.co.kr/guides/christmas-ai-video-prompts-2/): 산타 홈캠, 고양이 선물 도둑, 트리 점등까지 제품 사진 한 장으로 크리스마스 영상을 만드는 ChatGPT·Gemini 프롬프트 3종(한국어·영어).
 
 ## 용어
 - MoCRA: 미국 화장품 규제 현대화법. 화장품 제조시설 등록(2년마다 갱신)과 제품 리스팅(매년 갱신) 의무를 정함
