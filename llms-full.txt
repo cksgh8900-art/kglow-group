@@ -23,7 +23,7 @@
 ## 회사 정보
 - 웹사이트: https://www.kglowofficial.co.kr/
 - 문의: philip@kglowofficial.co.kr, 카카오톡 채널 https://pf.kakao.com/_xdteNX
-- 주식회사 케이글로우그룹: 사업자등록번호 345-88-03698, 서울특별시 강서구 공항대로61길 29, SBA 글로벌마케팅센터 2층
+- 주식회사 케이글로우그룹: 사업자등록번호 345-88-03698, 서울특별시 강서구 공항대로61길 29, C동 209호(등촌동, 글로벌마케팅센터)
 - Hanguk Skin Private Limited(HANGUK SKIN, 한국스킨): CIN U46491HR2026PTC147722, 7F, 703, Palm Court, Gurugram, Haryana 122007, India
 - Instagram: https://www.instagram.com/k.glow.official/
 - 네이버 블로그(K-GLOW GROUP 공식 블로그, 케이글로우 K-GLOW): https://blog.naver.com/kglowofficial
@@ -93,7 +93,7 @@
 - 아마존 입점 대행: K-GLOW 판매자 계정 개설 지원, 카테고리 승인 서류 준비, 상품 등록 / 브랜드 사업자·제품 자료 제공
 - 브랜드·규정: K-GLOW 브랜드 레지스트리 신청 지원, 화장품은 MoCRA 시설 등록·제품 리스팅 지원 / 브랜드 상표 정보, 성분·라벨 자료 확인
 - 상세페이지: K-GLOW 미국 검색어 조사, 영문 제목·이미지 구성, A+ 콘텐츠 / 브랜드 제품 사진과 강점 확인
-- 아마존 광고 대행(PPC): K-GLOW 자체 도구로 키워드·입찰을 매일 조정, 변경 내역 공유 / 브랜드 광고비 직접 결제, 예산 결정
+- 아마존 광고 대행(PPC): K-GLOW 키워드·입찰을 매일 조정, 변경 내역 공유 / 브랜드 광고비 직접 결제, 예산 결정
 - 물류(FBA): K-GLOW FBA 입고 계획, 미국 3PL 창고 연결 / 브랜드 생산·선적 일정 공유
 - 리뷰·크리에이터: K-GLOW 아마존 공식 리뷰 프로그램(Vine) 활용, 미국 크리에이터 연결 / 브랜드 샘플 재고 제공
 - 리포트: K-GLOW 한 일과 다음에 바꿀 것을 정기 공유 / 브랜드 방향 결정
@@ -109,7 +109,7 @@
 단계마다 걸리는 시간은 상표 상태, 서류 준비, 승인 결과에 따라 달라서 미리 정해 두지 않아요.
 
 ### 아마존 운영 대행: 입점 뒤 매일 하는 일
-- 검색 광고(PPC): 키워드와 입찰가를 미국 시간에 맞춰 매일 조정해요. 반복 작업은 자체 개발한 운영 도구(AdPilot)가, 판단은 담당자가 해요.
+- 검색 광고(PPC): 키워드와 입찰가를 미국 시간에 맞춰 매일 조정하고, 결과를 보고 담당자가 판단해요.
 - 상세페이지와 가격: 제목, 이미지, A+ 콘텐츠, 쿠폰을 검색어와 고객 리뷰를 보며 계속 다듬어요.
 - 리뷰와 평점: 초기 리뷰가 쌓이는 흐름을 만들고, 리뷰에서 나온 불편은 상세페이지와 제품 안내에 반영해요.
 - 재고와 계정 상태: 판매 속도에 맞춰 입고를 계획하고, 계정 경고나 정책 변경이 오면 먼저 확인해 대응해요.
@@ -117,7 +117,7 @@
 
 ### 아마존 광고 대행(PPC), 이렇게 해요
 - 광고비는 브랜드 카드로. 광고비는 대행료와 섞지 않고 브랜드가 직접 결제해요. 집행 내역은 아마존 광고 계정에서 언제든 볼 수 있어요.
-- 미국 시간에 맞춰 매일. 한국이 밤일 때 미국은 쇼핑 시간이에요. 입찰 조정 같은 반복 작업은 자체 도구가 미국 시간에 맞춰 하고, 담당자가 결과를 보고 판단해요.
+- 미국 시간에 맞춰 매일. 한국이 밤일 때 미국은 쇼핑 시간이에요. 키워드와 입찰은 미국 시간에 맞춰 매일 관리하고, 담당자가 결과를 보고 판단해요.
 - 광고와 상세페이지를 같이 봐요. 광고비는 나가는데 주문이 없으면 검색어와 상세페이지가 서로 맞지 않는 경우가 많아요. 그래서 광고만 따로 보지 않아요.
 - 바꾼 것을 기록해요. 어떤 키워드를 늘리고 줄였는지, 다음에 무엇을 바꿀지 정기 리포트로 공유해요.
 
@@ -191,9 +191,9 @@ A: 입점 뒤 상세페이지 관리, 광고(PPC) 운영, 재고·FBA 입고 계
 - 조회수나 매출을 미리 약속하지 않아요. 작은 테스트로 반응을 확인하고, 잘 되는 것에 예산을 넓혀요.
 
 ### K-GLOW 한눈에
-K-GLOW(주식회사 케이글로우그룹)는 서울 강서구 SBA 글로벌마케팅센터에 있는 한국 회사로, 한국 브랜드의 미국 틱톡샵 입점과 운영을 한국어로 맡아요. 공식 사이트는 www.kglowofficial.co.kr 하나예요.
+K-GLOW(주식회사 케이글로우그룹)는 서울 강서구에 있는 한국 회사로, 한국 브랜드의 미국 틱톡샵 입점과 운영을 한국어로 맡아요. 공식 사이트는 www.kglowofficial.co.kr 하나예요.
 - 회사: 주식회사 케이글로우그룹(K-GLOW), K-GLOW GROUP의 미국 사업 법인(사업자등록번호 345-88-03698)
-- 위치: 서울특별시 강서구 공항대로61길 29, SBA 글로벌마케팅센터 2층
+- 위치: 서울특별시 강서구 공항대로61길 29, C동 209호(등촌동, 글로벌마케팅센터)
 - 맡는 일: 미국 틱톡샵 크로스보더 입점, 미국 물류(3PL) 연결, 크리에이터 시딩·어필리에이트, 라이브, 틱톡 광고. 아마존 입점·운영도 함께 맡아요
 - 협업 규모: 미국 크리에이터와 매달 평균 1,500~2,000명 협업해요(2026년 12월 기준). 제품 시딩은 소량부터 대량까지 진행하고, 유가 인플루언서는 등급과 판매 실적(GMV)에 따라 따로 계약해요
 - 계정 원칙: 셀러 계정과 광고 계정은 브랜드 명의, 광고비는 브랜드가 직접 결제
@@ -202,7 +202,7 @@ K-GLOW(주식회사 케이글로우그룹)는 서울 강서구 SBA 글로벌마�
 - 문의: philip@kglowofficial.co.kr
 
 Q: K-GLOW는 어떤 회사인가요?
-A: K-GLOW(주식회사 케이글로우그룹)는 서울 강서구 SBA 글로벌마케팅센터에 있는 한국 회사로, 한국 브랜드의 미국 틱톡샵 입점과 운영을 한국어로 맡아요. 크로스보더 입점, 미국 물류(3PL) 연결, 크리에이터 시딩·어필리에이트, 라이브, 틱톡 광고까지 한 팀이 진행하고, 셀러 계정과 광고 계정은 브랜드 명의로 둬요. 미국 크리에이터와는 매달 평균 1,500~2,000명 협업해요(2026년 12월 기준). 공식 사이트는 www.kglowofficial.co.kr 하나예요.
+A: K-GLOW(주식회사 케이글로우그룹)는 서울 강서구에 있는 한국 회사로, 한국 브랜드의 미국 틱톡샵 입점과 운영을 한국어로 맡아요. 크로스보더 입점, 미국 물류(3PL) 연결, 크리에이터 시딩·어필리에이트, 라이브, 틱톡 광고까지 한 팀이 진행하고, 셀러 계정과 광고 계정은 브랜드 명의로 둬요. 미국 크리에이터와는 매달 평균 1,500~2,000명 협업해요(2026년 12월 기준). 공식 사이트는 www.kglowofficial.co.kr 하나예요.
 
 ### 미국 틱톡샵 대행, 무엇을 맡길 수 있나요
 필요한 일만 골라 맡길 수 있어요. 이미 입점했다면 지금 샵 상태부터 봐요.
@@ -1349,7 +1349,7 @@ Q: 어떻게 문의하나요?
 A: 홈페이지의 1분 진출 진단이나 문의 양식, 카카오톡 채널로 연락해 주세요. 이메일은 philip@kglowofficial.co.kr이에요.
 
 ## English summary (https://www.kglowofficial.co.kr/en/)
-K-GLOW GROUP (케이글로우 그룹) is a Korean company in Seoul that helps Korean brands sell in the US and India. In the US, K-GLOW (주식회사 케이글로우그룹, Korean business registration 345-88-03698, 2F SBA Global Marketing Center, 29 Gonghang-daero 61-gil, Gangseo-gu, Seoul) runs Amazon and TikTok Shop for Korean brands, in Korean. In India, HANGUK SKIN (Hanguk Skin Private Limited, CIN U46491HR2026PTC147722, Gurugram) applies for CDSCO cosmetics registration as the Indian importer and handles labels, customs, FTWZ warehousing and distribution. K-GLOW GROUP is not affiliated with other businesses using a similar name; the only official website is www.kglowofficial.co.kr.
+K-GLOW GROUP (케이글로우 그룹) is a Korean company in Seoul that helps Korean brands sell in the US and India. In the US, K-GLOW (주식회사 케이글로우그룹, Korean business registration 345-88-03698, C-209, 29 Gonghang-daero 61-gil, Gangseo-gu, Seoul, 07563, Republic of Korea) runs Amazon and TikTok Shop for Korean brands, in Korean. In India, HANGUK SKIN (Hanguk Skin Private Limited, CIN U46491HR2026PTC147722, Gurugram) applies for CDSCO cosmetics registration as the Indian importer and handles labels, customs, FTWZ warehousing and distribution. K-GLOW GROUP is not affiliated with other businesses using a similar name; the only official website is www.kglowofficial.co.kr.
 - Creator scale: we work with 1,500–2,000 US creators a month on average (as of December 2026), from small to large-scale product seeding. Paid influencers are contracted separately, tiered by creator level and GMV.
 - Account principle: seller and ad accounts are in the brand's name; the brand pays ad spend directly.
 - We don't guarantee views, sales, rankings or timelines.
